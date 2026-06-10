@@ -7,31 +7,31 @@ A unified, self-contained interactive single-file digital exhibition spanning ni
 
 ## 🏛️ Spatial Architecture: One Building, Two Wings
 
-The application is structured visually and conceptually as a vertical section drawing split by a central ground line representing `±0.00 m — NIVEAVS SOLI`.
+The application is structured visually and conceptually as a vertical section drawing split by a central ground line representing `±0.00 m - NIVEAVS SOLI`.
 
 ### 1. Light Wing: The Lapidarium (`#museum`)
 * **Concept:** Maps as limestone, travertine, or marble stelae mounted on walls.
 * **Analytical Instrument:** **Sex Lectiones (The Six Readings)**, adapted from classical epigraphic Leiden conventions to analyze the administrative and graphical mechanics of maps:
-  1. `‖` **ORDINATIO** — The geometric armature (projection, graticule, scale).
-  2. `A·B` **LITTERAE** — Letterforms and toponymy (who names the land, in what tongue).
-  3. `[ ]` **RESTITVTIO** — Restored or inherited content (the copying chain).
-  4. `⟨ ⟩` **CORRECTIO** — Instrumental correction (what was verified, measured, or improved).
-  5. `⟦ ⟧` **RASVRA** — Erasure (censorship, classifications, structural omissions).
-  6. `vac.` **VACAT** — Deliberate blank space (terra incognita, administrative voids).
-* **Interactive Tool:** **Collatio (The Comparison Desk)** — An interactive script engine allowing visitors to select any two stelae side-by-side to cross-examine their Six Readings, automatically calculating and explaining the absolute divergence value (`Δ`).
+  1. `‖` **ORDINATIO** - The geometric armature (projection, graticule, scale).
+  2. `A·B` **LITTERAE** - Letterforms and toponymy (who names the land, in what tongue).
+  3. `[ ]` **RESTITVTIO** - Restored or inherited content (the copying chain).
+  4. `⟨ ⟩` **CORRECTIO** - Instrumental correction (what was verified, measured, or improved).
+  5. `⟦ ⟧` **RASVRA** - Erasure (censorship, classifications, structural omissions).
+  6. `vac.` **VACAT** - Deliberate blank space (terra incognita, administrative voids).
+* **Interactive Tool:** **Collatio (The Comparison Desk)** - An interactive script engine allowing visitors to select any two stelae side-by-side to cross-examine their Six Readings, automatically calculating and explaining the absolute divergence value (`Δ`).
 
 ### 2. Dark Wing: The Excavation (`#trench`)
 * **Concept:** Earth-bound exploration through stratigraphic excavation down to bedrock layer (`-187.6 cm`).
 * **Analytical Instrument:** **Quinque Sigilla (The Five Seals)**, measuring field qualities scored systematically from 0 to 5 in half-points:
-  * `M` **MENSVRA** — Measurement accuracy (from symbolic topography to geodetic triangulation).
-  * `A` **AVCTORITAS** — Political power and imperial/state mechanics driving the execution.
-  * `N` **NOMINA** — Toponymic density and cross-linguistic layering.
-  * `L` **LIMES** — Hardness and survey definition of borders and military frontiers.
-  * `S` **SILENTIVM** — Strategic or technical silences and missing data blocks.
+  * `M` **MENSVRA** - Measurement accuracy (from symbolic topography to geodetic triangulation).
+  * `A` **AVCTORITAS** - Political power and imperial/state mechanics driving the execution.
+  * `N` **NOMINA** - Toponymic density and cross-linguistic layering.
+  * `L` **LIMES** - Hardness and survey definition of borders and military frontiers.
+  * `S` **SILENTIVM** - Strategic or technical silences and missing data blocks.
 * **Interactive Tools:**
-  * **Sectio (Section Comparison)** — A dynamically generated **SVG Radar/Pentagon Chart** that overlays the Five-Seal profiles of any two layers, outputting calculated qualitative deltas.
-  * **Sondaje (The Test Pits)** — Deep-bore vertical drill cores on four specific modern geographical toponyms (**Sarmizegetusa, Apulum, Napoca, Drobeta**), tracking how their naming conventions, spellings, and scripts morph, disappear, or shift across 19 centuries.
-  * **Core-Sample Sticky Column** — A continuous scrolling sidebar navigator mirroring the physical soil profile of the trench, utilizing a scroll-spy HUD to feed alive data tracking exact depth and estimated timeline years.
+  * **Sectio (Section Comparison)** - A dynamically generated **SVG Radar/Pentagon Chart** that overlays the Five-Seal profiles of any two layers, outputting calculated qualitative deltas.
+  * **Sondaje (The Test Pits)** - Deep-bore vertical drill cores on four specific modern geographical toponyms (**Sarmizegetusa, Apulum, Napoca, Drobeta**), tracking how their naming conventions, spellings, and scripts morph, disappear, or shift across 19 centuries.
+  * **Core-Sample Sticky Column** - A continuous scrolling sidebar navigator mirroring the physical soil profile of the trench, utilizing a scroll-spy HUD to feed alive data tracking exact depth and estimated timeline years.
 
 ---
 
